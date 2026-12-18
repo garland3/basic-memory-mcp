@@ -8,9 +8,9 @@ version = "0.1.0"
 description = "An MCP server that gives a model a persistent notebook backed by a folder of Markdown files."
 readme = "README.md"
 license = { text = "MIT" }
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = [
-    "fastmcp>=3.1,<4",
+    "fastmcp>=4.2.6,<5",
     "pyyaml>=6.0",
 ]
 

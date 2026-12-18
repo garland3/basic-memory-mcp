@@ -361,7 +361,7 @@ async def test_cli_default_schemas_have_no_atlas_user(tmp_path) -> None:
         tools = await c.list_tools()
     assert tools
     for t in tools:
-        assert "_atlas_user" not in t.inputSchema.get("properties", {})
+        assert "_atlas_user" not in t.input_schema.get("properties", {})
 
 
 async def test_cli_multi_tenant_flag_adds_atlas_user(tmp_path) -> None:
@@ -369,7 +369,7 @@ async def test_cli_multi_tenant_flag_adds_atlas_user(tmp_path) -> None:
         tools = await c.list_tools()
     assert tools
     for t in tools:
-        assert "_atlas_user" in t.inputSchema.get("properties", {}), t.name
+        assert "_atlas_user" in t.input_schema.get("properties", {}), t.name
 
 
 async def test_cli_multi_tenant_env_var_adds_atlas_user(tmp_path) -> None:
@@ -377,7 +377,7 @@ async def test_cli_multi_tenant_env_var_adds_atlas_user(tmp_path) -> None:
         tools = await c.list_tools()
     assert tools
     for t in tools:
-        assert "_atlas_user" in t.inputSchema.get("properties", {}), t.name
+        assert "_atlas_user" in t.input_schema.get("properties", {}), t.name
 
 
 async def test_cli_end_to_end_tenant_write_and_refusal(tmp_path) -> None:
